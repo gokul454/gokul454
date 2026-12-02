@@ -1,0 +1,108 @@
+{
+  "username": "gokul454",
+  "name": "Gokul Gangadharan",
+  "roles": [
+    "SharePoint Developer",
+    "Frontend Engineer",
+    "React Developer",
+    "Full Stack Learner"
+  ],
+  "location": "Calicut, Kerala, India",
+  "college": "IGNOU · BCA Data Science (distance learning)",
+  "study_years": "Study period: add enrollment years",
+  "learning": [
+    "ASP.NET Core",
+    "Azure",
+    "Power Platform",
+    "AI engineering"
+  ],
+  "skills": [
+    "SharePoint",
+    "SPFx",
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "PnPjs",
+    "Power Automate",
+    "SQL Server",
+    "Node.js",
+    "Firebase",
+    "Tailwind CSS",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "pierianclonespfx",
+      "description": "SharePoint Framework application; add a concise project summary.",
+      "language": "TypeScript",
+      "tech": [
+        "SPFx",
+        "React",
+        "TypeScript"
+      ],
+      "url": "https://github.com/gokul454/pierianclonespfx"
+    },
+    {
+      "name": "netflixclone",
+      "description": "Netflix-inspired streaming interface; add the exact feature summary.",
+      "language": "JavaScript",
+      "tech": [
+        "React",
+        "CSS",
+        "API"
+      ],
+      "url": "https://github.com/gokul454/netflixclone"
+    },
+    {
+      "name": "projexion",
+      "description": "Project repository; add the verified one-line description.",
+      "language": "TypeScript",
+      "tech": [
+        "React",
+        "TypeScript"
+      ],
+      "url": "https://github.com/gokul454/projexion"
+    },
+    {
+      "name": "ToDoApp-React",
+      "description": "Task management application built with React.",
+      "language": "JavaScript",
+      "tech": [
+        "React",
+        "JavaScript"
+      ],
+      "url": "https://github.com/gokul454/ToDoApp-React"
+    }
+  ],
+  "coding_platforms": {
+    "LeetCode": {
+      "url": "",
+      "count": "Add solved count",
+      "label": "Problems solved"
+    },
+    "CodeChef": {
+      "url": "",
+      "count": "Add rating",
+      "label": "Rating"
+    },
+    "GeeksforGeeks": {
+      "url": "",
+      "count": "Add score",
+      "label": "Score"
+    },
+    "HackerRank": {
+      "url": "",
+      "count": "Add stars",
+      "label": "Badges"
+    }
+  },
+  "links": {
+    "github": "https://github.com/gokul454",
+    "email": "mailto:ADD_EMAIL",
+    "linkedin": "https://www.linkedin.com/in/gokul-k-902176325/",
+    "leetcode": "",
+    "codechef": "",
+    "geeksforgeeks": "",
+    "hackerrank": ""
+  }
+}
